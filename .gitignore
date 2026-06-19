@@ -1,3 +1,8 @@
 bin
 obj
 .idea
+*.DotSettings.user
+
+# Ignore lib folder, which contains reference assemblies
+lib
+
